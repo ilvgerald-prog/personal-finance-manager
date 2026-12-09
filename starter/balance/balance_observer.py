@@ -9,7 +9,10 @@ class IBalanceObserver:
 class PrintObserver(IBalanceObserver):
     def update(self, balance, transaction):
         """Print balance update message."""
-        pass
+        print(
+            f"Transaction: {transaction} | "
+            f"Current Balance: ${balance.get_balance():.2f}"
+        )
 
 
 class LowBalanceAlertObserver(IBalanceObserver):

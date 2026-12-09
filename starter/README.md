@@ -13,11 +13,13 @@ I used Adapter to convert external freelance income into standard Transaction ob
 I implemented Observer to notify registered observers whenever the balance changes and trigger alerts when the balance falls below a configured threshold.
 
 ### Strategy Pattern
-I implemented NoFeeStrategy, FlatFeeStrategy, and PercentageFeeStrategy.
+Why I Chose the Strategy Pattern
 
-FeeCalculator allows these strategies to be switched at runtime without changing its calculation logic.
+I chose Strategy because it allows flexible transaction fee calculations.
 
-Fee calculations are demonstrated separately and do not affect the account balance.
+FeeCalculator supports NoFee, FlatFee, and PercentageFee without changing the main logic.
+
+It improves flexibility and testing, but adds more classes and complexity.
 
 ### Testing
 I used Python unittest to verify the application. All 17 unit tests passed.
